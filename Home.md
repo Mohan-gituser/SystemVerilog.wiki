@@ -1,6 +1,6 @@
 ### Contents
 ` 
-  # 1. Data types
+  # [1.-Data-types](https://github.com/Mohan-gituser/SystemVerilog/wiki/1.-Data-types)
   # 2. Procedural statements
   # 3. OOP
   # 4. Randomization
