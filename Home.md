@@ -1,7 +1,5 @@
-### Contents 
-
-*** 
-  ## 1. Standard crisspear book
+### Contents
+  1.Standard crisspear book
 
 
 
